@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script src="script.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+
+  <style>
+
+  </style>
+</head>
+
+<body class="flex items-center justify-center  min-h-screen ">
+  <div class="bg-white shadow-2xl rounded-2xl p-6 w-80">
+
+    <input id="result" type="text" placeholder="enter"     class="w-full text-right text-2xl font-semibold p-3 border rounded-lg mb-4 focus:outline-none focus:ring-2 focus:ring-blue-500" 
+>
+
+    <!-- Buttons Grid -->
+    <div class="grid grid-cols-4 gap-3">
+
+      <button type="button" onclick="displayNumber(7)" class="bg-gray-200 rounded-lg py-3 text-lg font-bold hover:bg-gray-300">7</button>
+      <button type="button" onclick="displayNumber(8)" class="bg-gray-200 rounded-lg py-3 text-lg font-bold hover:bg-gray-300">8</button>
+      <button type="button" onclick="displayNumber(9)" class="bg-gray-200 rounded-lg py-3 text-lg font-bold hover:bg-gray-300">9</button>
+      <button type="button" onclick="displayNumber('*')"  class="bg-blue-400 text-white rounded-lg py-3 text-lg font-bold hover:bg-blue-500">*</button>
+
+      <button type="button" onclick="displayNumber(4)" class="bg-gray-200 rounded-lg py-3 text-lg font-bold hover:bg-gray-300">4</button>
+      <button type="button" onclick="displayNumber(5)" class="bg-gray-200 rounded-lg py-3 text-lg font-bold hover:bg-gray-300">5</button>
+      <button type="button" onclick="displayNumber(6)" class="bg-gray-200 rounded-lg py-3 text-lg font-bold hover:bg-gray-300">6</button>
+      <button type="button" onclick="displayNumber('-')"  class="bg-blue-400 text-white rounded-lg py-3 text-lg font-bold hover:bg-blue-500">-</button>
+
+      <button type="button" onclick="displayNumber(1)" class="bg-gray-200 rounded-lg py-3 text-lg font-bold hover:bg-gray-300">1</button>
+      <button type="button" onclick="displayNumber(2)" class="bg-gray-200 rounded-lg py-3 text-lg font-bold hover:bg-gray-300">2</button>
+      <button type="button" onclick="displayNumber(3)" class="bg-gray-200 rounded-lg py-3 text-lg font-bold hover:bg-gray-300">3</button>
+      <button type="button" onclick="displayNumber('+')"  class="bg-blue-400 text-white rounded-lg py-3 text-lg font-bold hover:bg-blue-500">+</button>
+      <button type="button" onclick="clearText()"
+        class="bg-red-400 text-white rounded-lg  font-bold hover:bg-red-500">AC</button>
+      <button type="button" onclick="displayNumber(0)" class="bg-gray-200 rounded-lg py-3 text-lg font-bold hover:bg-gray-300">0</button>
+      <button type="button" onclick="displayNumber('/')"  class="bg-blue-400 text-white rounded-lg py-3 text-lg font-bold hover:bg-blue-500">/</button>
+      <button type="button" onclick="calculation()"  class="bg-green-400 text-white rounded-lg py-3 text-lg font-bold hover:bg-green-500">=</button>
+      <button type="button" onclick="lastDigit()"  class="bg-yellow-400 text-white rounded-lg py-3 text-lg font-bold hover:bg-yellow-500">Back</button>
+
+    </div>
+  </div>
+</body>
+
+</html>
